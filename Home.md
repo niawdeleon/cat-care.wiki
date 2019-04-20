@@ -1,6 +1,10 @@
 Welcome to the cat-care wiki!
 
 # Product Plan
+https://github.com/niawdeleon/cat-care/projects
+
+## Tasks
+
 
 ## Users
 Users are cat lovers who interact with community (stray) cats, feed them and take care of their health, conduct TNVR activities and generally care about the fate of community cats.
