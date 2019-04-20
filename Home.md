@@ -16,21 +16,23 @@ It’s important for them to know the health status of each cat, feeding times, 
 ### Draft survey questions
 
 _We need to trim down the questions below_
-* Where do you live and work?
-* Are you part of a community cat Facebook group?
+* Where do you interact with cats?
+* Is it where you live?
+* Is it where you work?
 * Which one?
-* What’s your age and profession?
-* What’s your level of education?
-* What kind of phone do you have?
 * How often do you interact with your community strays?
 * Why do you interact with the cats?
 * Do you have any favorite cats or spots?
 * Do you experience concerns regarding stray cats in your community?
-* What activities do you do with your community cats?
+* What activities do you do with your community cats? [Feed, TNVR, Bring to vet, Play/Cuddle]
 * Do you report the status of the community cats to other members of the community?
-* If yes, how do you track and report the community cats?
+* If yes, how do you track and report your activities and the status of your community cats?
+* Are you part of a community cat Facebook group?
+* How satisfied are you with the way you track and communicate about your community cats?
 * What do you dislike about the current way you track community cats?
-* Do you own a smartphone?
+* What do you like about the current way you track community cats?
+* What kind of phone do you have?
+* What kind of phone do you have? Do you own a smartphone?
 * What kind? [iOS, Android, Other]
 * What apps do you use everyday?
 
