@@ -13,7 +13,9 @@ It’s important for them to know the health status of each cat, feeding times, 
 
 ## Discovery
 
-### Draft interview questions
+### Draft survey questions
+
+_We need to trim down the questions below_
 * Where do you live and work?
 * Are you part of a community cat Facebook group?
 * Which one?
@@ -23,11 +25,14 @@ It’s important for them to know the health status of each cat, feeding times, 
 * How often do you interact with your community strays?
 * Why do you interact with the cats?
 * Do you have any favorite cats or spots?
-* Do you experience concerns regarding stray cats in Ortigas?
+* Do you experience concerns regarding stray cats in your community?
 * What activities do you do with your community cats?
 * Do you report the status of the community cats to other members of the community?
 * If yes, how do you track and report the community cats?
 * What do you dislike about the current way you track community cats?
+* Do you own a smartphone?
+* What kind? [iOS, Android, Other]
+* What apps do you use everyday?
 
 ## Problem Statement
 Metro Manila has many stray cats and people who care for the cats. Examples of cat care communities include: Cats of Ortigas, DLSU Pusa, Cats of Trinoma, Cats of BGC, Cats of Ateneo.
