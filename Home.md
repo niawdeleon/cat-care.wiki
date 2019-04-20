@@ -1,0 +1,71 @@
+Welcome to the cat-care wiki!
+
+# Product Plan
+
+_Currently drafting here but might transfer to Github using their Projects feature_
+
+## Users
+Users are cat lovers who interact with community (stray) cats, feed them and take care of their health, conduct TNVR activities and generally care about the fate of community cats.
+
+It’s important for them to know the health status of each cat, feeding times, and location. Most of them are currently using Facebook groups but it’s difficult to track this information since Facebook is not exactly designed for these needs.
+
+## Discovery
+
+### Draft interview questions
+* Where do you live and work?
+* Are you part of a community cat Facebook group?
+* Which one?
+* What’s your age and profession?
+* What’s your level of education?
+* What kind of phone do you have?
+* How often do you interact with your community strays?
+* Why do you interact with the cats?
+* Do you have any favorite cats or spots?
+* Do you experience concerns regarding stray cats in Ortigas?
+* What activities do you do with your community cats?
+* Do you report the status of the community cats to other members of the community?
+* If yes, how do you track and report the community cats?
+* What do you dislike about the current way you track community cats?
+
+## Problem Statement
+Metro Manila has many stray cats and people who care for the cats. Examples of cat care communities include: Cats of Ortigas, DLSU Pusa, Cats of Trinoma, Cats of BGC, Cats of Ateneo.
+
+However, it is currently difficult to track the status or location of community cats, which makes it hard for their caretakers and cat welfare groups to administer proper care.
+
+## Comparative Analysis
+
+Someone previously made some UX work on a similar app in Singapore but it doesn’t seem that their app is actually live:
+https://medium.com/@markchoo/catalog-an-app-to-track-stray-community-cats-e6cb291bf09a
+Product Statement
+
+## Features
+What features are required, what are nice to have, and what are backlogged for later?
+
+## Components and Screens
+What are the pages or URLs the product will have, and are there non-user facing parts?
+
+## User Experience (UX)
+Taking what we know about users and what we want to build, what are their main flows and experiences within the product? How would a user perform the core actions in the product?
+
+## Open Questions
+What are the things we don't yet know or made assumptions about that should be tested to make sure everything is viable and will work like we expect it to? We'll list open questions and then try to answer them within the document, to have a record of potential problems and the solutions we came up with.
+
+# Technical Plan
+
+## Core Technology
+Programming languages, frameworks, open sourced libraries, public data sets, important third-party APIs. What are the core pieces the product will be built with?
+
+## Data Models
+What are the main objects that this product deals with? What are their properties and methods? What are the relationships between them?
+
+## User Flows
+As users follow the key flows from the Product Spec, what will happen at a tech level? How and when will things be processed? When and where will data be saved?
+
+## Technical Diagram
+How will systems communicate? How will 3rd-party services be integrated?
+
+## Infrastructure & Ops
+Hosting? Deploying? Logging? Testing? Monitoring? Analytics?
+
+## Open Questions
+Are there technical feasibility issues? Do we need to hack together quick prototypes to make sure something is possible? Just like with the Product Spec, we'll enumerate these and then try to go through and answer them before moving on to the next steps.
