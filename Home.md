@@ -5,6 +5,8 @@ Welcome to the cat-care wiki!
 ## Tasks
 https://github.com/niawdeleon/cat-care/projects
 
+## Overview
+My idea for the app was a way to track community cats: see who has fed them, when, how often, and whether there's anything abnormal about their behavior, whether they're already neutered, etc. —Niaw
 
 ## Users
 Users are cat lovers who interact with community (stray) cats, feed them and take care of their health, conduct TNVR activities and generally care about the fate of community cats.
@@ -12,6 +14,8 @@ Users are cat lovers who interact with community (stray) cats, feed them and tak
 It’s important for them to know the health status of each cat, feeding times, and location. Most of them are currently using Facebook groups but it’s difficult to track this information since Facebook is not exactly designed for these needs.
 
 ## Discovery
+
+In the Cats of Ortigas community, I've seen some of the problems that result from the lack of a good way to track the community cats. I would like to know whether these problems also exist in other communities like Cats of BGC and validate whether an app is the best way to solve them.
 
 ### Draft survey questions
 
@@ -40,6 +44,10 @@ _We need to trim down the questions below_
 Metro Manila has many stray cats and people who care for the cats. Examples of cat care communities include: Cats of Ortigas, DLSU Pusa, Cats of Trinoma, Cats of BGC, Cats of Ateneo.
 
 However, it is currently difficult to track the status or location of community cats, which makes it hard for their caretakers and cat welfare groups to administer proper care.
+
+### Hunger
+In the Cats of Ortigas community, one of the problems is that some cats are fed more often than others. This leads to a situation where some cats become obese while others go hungry. The community has tried to create an inventory of the feeding spots but it has not led to a resolution of the issue. There are Facebook group chats for the volunteer groups's feeding committee, but this does not represent all the people in Ortigas and it takes time to reconcile and stay updated on who has fed which cat and when.
+
 
 ## Comparative Analysis
 
