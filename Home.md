@@ -1,9 +1,9 @@
 Welcome to the cat-care wiki!
 
 # Product Plan
-https://github.com/niawdeleon/cat-care/projects
 
 ## Tasks
+https://github.com/niawdeleon/cat-care/projects
 
 
 ## Users
